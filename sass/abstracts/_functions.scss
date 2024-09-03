@@ -1,0 +1,23 @@
+@function calcColumnOneWidth($totalWidth, $numCols) {
+  @return calc(
+    (#{$totalWidth} - (#{$numCols} - 1) * #{$gutter-horizontal}) / #{$numCols}
+  );
+}
+
+@function calcColumnTwoWidth($totalWidth, $numCols) {
+  @return calc(
+    2 *
+      (
+        (#{$totalWidth} - (#{$numCols} - 1) * #{$gutter-horizontal}) / #{$numCols}
+      ) + #{$gutter-horizontal}
+  );
+}
+
+@function calcColumnThreeWidth($totalWidth, $numCols) {
+  @return calc(
+    3 *
+      (
+        (#{$totalWidth} - (#{$numCols} - 1) * #{$gutter-horizontal}) / #{$numCols}
+      ) + 2 * #{$gutter-horizontal}
+  );
+}
